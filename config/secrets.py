@@ -1,0 +1,1 @@
+API_KEY = 'ghp_synthetic_test_token_for_alert'
